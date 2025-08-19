@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de JavaScript</title>
+    <link rel="stylesheet" type="text/css" href="_css/style.css">
+</head>
+
+<body>
+    <script>
+
+        function imagemMessage() {
+            alert("Essa imagem representa a linguagem de programção Java Script");
+        }
+        document.write("<h1 id= title>" + document.title + "</h1>")
+        document.write("<p id=par> Exercício 04</p>")
+    </script>
+    <button class="confirm" type="submit" onclick="alert('Confirmado!')">Confirma</button>
+    <button class="cancel" type="button" onclick="alert('Cancelado!')">Cancela</button>
+    <button class="limp" type="reset" onclick="alert('Página Limpada')">Limpa</button><br>
+
+    <br>
+    <img class="image" onclick="imagemMessage()" src="_imagem/Unofficial_JavaScript_logo_2.svg.png">
+    <br><br>
+    <button class="imprim" onclick="window.print()">Imprimir</button>
+</body>
+
+</html>
